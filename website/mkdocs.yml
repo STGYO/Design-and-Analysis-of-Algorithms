@@ -1,0 +1,119 @@
+site_name: Design and Analysis of Algorithms
+site_description: Structured notes, practice questions, glossary, and C implementations.
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - Units:
+      - Overview: units_overview.md
+      - 'Unit 1 Notes - Introduction to Algorithms': Unit1_Introduction/Unit_1_notes.md
+      - 'Unit 2 Notes - Sorting, Searching, and Divide & Conquer': Unit2_Sorting_Divide_Conquer/Unit_2_notes.md
+      - 'Unit 3 Notes - Greedy and Dynamic Programming': Unit3_Greedy_Dynamic/Unit_3_notes.md
+      - 'Unit 4 Notes - Graph Algorithms': Unit4_Graph_Algorithms/Unit_4_notes.md
+      - 'Unit 5 Notes - String Matching, Approximation, and NP-Completeness': Unit5_String_NP/Unit_5_notes.md
+  - Practice:
+      - Overview: practice_overview.md
+      - 'Unit 1':
+          - 'Very Short Answer Questions': Questions_Answers/Unit_1/Very_Short_Answer_Questions.md
+          - 'Short Answer Questions': Questions_Answers/Unit_1/Short_Answer_Questions.md
+          - 'Long Answer Questions': Questions_Answers/Unit_1/Long_Answer_Questions.md
+          - 'Case Study Based Questions': Questions_Answers/Unit_1/Case_Study_Based_Questions.md
+      - 'Unit 2':
+          - 'Very Short Answer Questions': Questions_Answers/Unit_2/Very_Short_Answer_Questions.md
+          - 'Short Answer Questions': Questions_Answers/Unit_2/Short_Answer_Questions.md
+          - 'Long Answer Questions': Questions_Answers/Unit_2/Long_Answer_Questions.md
+          - 'Case Study Based Questions': Questions_Answers/Unit_2/Case_Study_Based_Questions.md
+      - 'Unit 3':
+          - 'Very Short Answer Questions': Questions_Answers/Unit_3/Very_Short_Answer_Questions.md
+          - 'Short Answer Questions': Questions_Answers/Unit_3/Short_Answer_Questions.md
+          - 'Long Answer Questions': Questions_Answers/Unit_3/Long_Answer_Questions.md
+          - 'Case Study Based Questions': Questions_Answers/Unit_3/Case_Study_Based_Questions.md
+      - 'Unit 4':
+          - 'Very Short Answer Questions': Questions_Answers/Unit_4/Very_Short_Answer_Questions.md
+          - 'Short Answer Questions': Questions_Answers/Unit_4/Short_Answer_Questions.md
+          - 'Long Answer Questions': Questions_Answers/Unit_4/Long_Answer_Questions.md
+          - 'Case Study Based Questions': Questions_Answers/Unit_4/Case_Study_Based_Questions.md
+      - 'Unit 5':
+          - 'Very Short Answer Questions': Questions_Answers/Unit_5/Very_Short_Answer_Questions.md
+          - 'Short Answer Questions': Questions_Answers/Unit_5/Short_Answer_Questions.md
+          - 'Long Answer Questions': Questions_Answers/Unit_5/Long_Answer_Questions.md
+          - 'Case Study Based Questions': Questions_Answers/Unit_5/Case_Study_Based_Questions.md
+  - Glossary:
+      - Overview: glossary_overview.md
+      - 'Complexity Analysis Glossary': Glossary/complexity_analysis.md
+      - 'Graph Theory Basics Glossary': Glossary/graph_theory_basics.md
+      - 'NP-Completeness Glossary': Glossary/np_completeness.md
+      - 'Proofs, Probability, and Linear Programming Glossary': Glossary/proofs_probability_lp.md
+      - 'Recurrence Methods Glossary': Glossary/recurrence_methods.md
+  - Exercises:
+      - Overview: exercises_overview.md
+      - 'Question 1: DNA Strand Similarity Using Unit-3 Dynamic Programming': Exercise/Question_1.md
+      - 'Question 2: Minimum Notes for Target Transaction Amount Using Unit-3 Dynamic Programming': Exercise/Question_2.md
+  - Code:
+      - Index: code_index.md
+      - 'Unit 2 - Sorting, Searching and Divide-and-Conquer':
+          - 'Binary Search': Code/unit-2/binary-search.md
+          - 'Binary Search Tree': Code/unit-2/binary-search-tree.md
+          - 'Bubble Sort': Code/unit-2/bubble-sort.md
+          - 'Counting Sort': Code/unit-2/counting-sort.md
+          - 'Insertion Sort': Code/unit-2/insertion-sort.md
+          - 'Linear Search': Code/unit-2/linear-search.md
+          - 'Matrix Multiplication': Code/unit-2/matrix-multiplication.md
+          - 'Merge Sort': Code/unit-2/merge-sort.md
+          - 'Quick Sort': Code/unit-2/quick-sort.md
+          - 'Selection Sort': Code/unit-2/selection-sort.md
+          - 'Strassen Matrix': Code/unit-2/strassen-matrix.md
+      - 'Unit 3 - Greedy and Dynamic Programming':
+          - 'Activity Selection': Code/unit-3/activity-selection.md
+          - 'Assembly Line DP': Code/unit-3/assembly-line-dp.md
+          - 'Greedy Knapsack': Code/unit-3/greedy-knapsack.md
+          - 'Knapsack DP': Code/unit-3/knapsack-dp.md
+          - 'Kruskal MST': Code/unit-3/kruskal-mst.md
+          - 'LCS DP': Code/unit-3/lcs-dp.md
+          - 'Making Change DP': Code/unit-3/making-change-dp.md
+          - 'Matrix Chain DP': Code/unit-3/matrix-chain-dp.md
+          - 'Prim MST': Code/unit-3/prim-mst.md
+      - 'Unit 4 - Graph Algorithms':
+          - 'Bellman Ford': Code/unit-4/bellman-ford.md
+          - 'BFS': Code/unit-4/bfs.md
+          - 'DFS': Code/unit-4/dfs.md
+          - 'Dijkstra': Code/unit-4/dijkstra.md
+          - 'Floyd Warshall': Code/unit-4/floyd-warshall.md
+          - 'Ford Fulkerson': Code/unit-4/ford-fulkerson.md
+          - 'Graph Adj List': Code/unit-4/graph-adj-list.md
+          - 'Graph Adj Matrix': Code/unit-4/graph-adj-matrix.md
+          - 'Johnson Algorithm': Code/unit-4/johnson-algorithm.md
+          - 'Topological Sort': Code/unit-4/topological-sort.md
+      - 'Unit 5 - String Matching and NP-Completeness':
+          - 'Finite Automata String Match': Code/unit-5/finite-automata-string-match.md
+          - 'KMP': Code/unit-5/kmp.md
+          - 'Naive String Match': Code/unit-5/naive-string-match.md
+          - 'Rabin Karp': Code/unit-5/rabin-karp.md
